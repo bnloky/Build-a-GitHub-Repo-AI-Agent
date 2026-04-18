@@ -1,0 +1,6 @@
+# Create .gitignore
+echo "logs/
+.env
+.envrc
+__pycache__/
+*.pyc" > .gitignore
